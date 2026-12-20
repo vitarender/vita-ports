@@ -1,0 +1,28 @@
+# Vita Ports
+
+Unofficial PlayStation Vita ports powered by **VitaRender**, ready to install. Each folder contains the release VPK, changelog, helper tools, and a README with requirements, setup steps, controls, and cheats.
+
+No commercial game data is included. You must supply your own copy of each game.
+
+> **Source Code Policy:** The source code for each port will be published **1–2 months after its official release**. If that time has already passed and the source code has not been published yet, please **open an issue** in this repository.
+
+## Available Ports
+
+| Cover | Game | Title ID | Version | Folder | Source |
+| :---: | :--- | :---: | :---: | :---: | :---: |
+| <img src="Sonic%20Riders/icon0.png" width="64" alt="Sonic Riders"> | **Sonic Riders** *(PC 2006)* | `SNRD00001` | `01.10` | [Open Folder](Sonic%20Riders/) | [Source Code]() |
+
+## Common Requirements
+
+- A PlayStation Vita or PS TV running HENkaku / Ensō (3.60 / 3.65) with **Enable unsafe homebrew** enabled in HENkaku Settings.
+- **`libshacccg.suprx`** installed in `ur0:data/` (extracted on-console with [ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D) or ShaRKF00D).
+
+Check each game's README for its exact requirements and game data instructions.
+
+## Reporting an Issue
+
+If you run into a bug or crash, open an issue and include:
+
+1. The game name and VPK version.
+2. What happened and where in the game it occurred.
+3. The diagnostic log saved via the in-game menu (`L + R + SELECT` → **Tools** → **Save Logs**, written to `ux0:data/vitarender/logs/<TITLEID>_logs.txt`).

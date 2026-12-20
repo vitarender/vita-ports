@@ -1,0 +1,14 @@
+Sonic Riders for PS Vita — Changelog
+
+v1.10
+- Migrated graphics backend from vitaGL to VitaRender.
+- The game runs at native resolution.
+- Added native GPU DXT1/DXT3/DXT5 compressed textures, D3D9 linear fog, environment reflections, character specular/rim sheen, character shadows in gameplay and cutscenes, turbo boost auras, and fixed Speed rail-grind sparks.
+- Fixed tunnel vertex-color shading in Metal City and camera-distance floor texture glitches in post-race cutscenes.
+- Fixed Sky Road crash before the QTE section.
+- Added automatic PS Vita system language detection and persistent Text / Voice language options.
+- Expanded Cheats tab in L + R + SELECT (Unlock All Characters, Tracks, Gears, Missions, Infinite Air P1, Max Rings / Lv.3 P1, Hide In-Game HUD).
+- Optimized Core 0 stencil shadows, dynamic culling, and CPU overhead for tighter 60 FPS lock across races.
+
+v1.00
+- Initial PS Vita release.
