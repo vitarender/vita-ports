@@ -4,13 +4,14 @@ Unofficial PlayStation Vita ports powered by **VitaRender**, ready to install. E
 
 No commercial game data is included. You must supply your own copy of each game.
 
-> **Source Code Policy:** The source code for each port will be published **1–2 months after its official release**. If that time has already passed and the source code has not been published yet, please **open an issue** in this repository.
+> **Source Code Policy:** The source code for each port will be published **15 days after its official release**. If that time has already passed and the source code has not been published yet, please **open an issue** in this repository.
 
 ## Available Ports
 
 | Cover | Game | Title ID | Version | Folder | Source |
 | :---: | :--- | :---: | :---: | :---: | :---: |
 | <img src="Sonic%20Riders/icon0.png" width="64" alt="Sonic Riders"> | **Sonic Riders** *(PC 2006)* | `SNRD00001` | `01.10` | [Open Folder](Sonic%20Riders/) | [Source Code]() |
+| <img src="The%20Simpsons%20Arcade/icon0.png" width="64" alt="The Simpsons Arcade"> | **The Simpsons Arcade** *(iOS 1.1.43)* | `SMPA00001` | `01.20` | [Open Folder](The%20Simpsons%20Arcade/) | [Source Code](https://github.com/vitarender/The-Simpsons-Arcade-PSVita) |
 
 ## Common Requirements
 

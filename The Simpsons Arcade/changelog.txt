@@ -1,0 +1,11 @@
+The Simpsons Arcade for PS Vita — Changelog
+
+v1.20
+- Migrated graphics backend from vitaGL to VitaRender.
+- Fixed building wall overlap clipping on corners.
+- Fixed text turning into white blocks during first-time .ipa unpacking.
+- Added built-in VitaRender in-game menu (L + R + SELECT) with Cheats (Infinite Health, Damage Multiplier 1x/2x/4x, Infinite Lives, Unlock All Levels), Performance HUD, JPG Screenshots, and Game Options (Widescreen 16:9 Levels, Hi-Res Framebuffer, Show Touch Controls).
+- Updated LiveArea to frameless floating logo layout.
+
+v1.10
+- Initial PS Vita release.
