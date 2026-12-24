@@ -153,7 +153,7 @@ All changes are saved automatically (options marked *Restart Required* will prom
 ## Credits
 
 - **Port by Papileno**
-- **VitaRender** — clean-room PS Vita `SceGxm` graphics runtime & overlay
+- **[VitaRender](https://github.com/vitarender/Vitarender-public)** — independent PlayStation Vita (`SceGxm`) graphics runtime, OpenGL ES 2.0 layer & in-game telemetry overlay
 - **pcrecomp** by sp00nznet — x86-32 static recompiler runtime & Win32 HLE
 - **VitaSDK** / `vitasdk-softfp`
 - *Sonic Riders* is © SEGA / Sonic Team. This is an unofficial fan port and is not affiliated with SEGA.

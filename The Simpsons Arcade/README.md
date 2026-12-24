@@ -97,7 +97,7 @@ Press **`L + R + SELECT`** at any time to open the built-in **VitaRender** overl
 ## Credits
 
 - **Port by Papileno**
-- **[VitaRender](https://github.com/vitarender/Vitarender-public)** — clean-room PS Vita `SceGxm` graphics runtime & overlay
+- **[VitaRender](https://github.com/vitarender/Vitarender-public)** — independent PlayStation Vita (`SceGxm`) graphics runtime, OpenGL ES 2.0 layer & in-game telemetry overlay
 - **bythos14** — `kubridge`
 - **VitaSDK** (`vitasdk-softfp`)
 - *The Simpsons Arcade* is © Electronic Arts / 20th Century Fox. This is an unofficial fan port not affiliated with EA or 20th Century Fox.
