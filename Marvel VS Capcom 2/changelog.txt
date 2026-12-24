@@ -1,0 +1,13 @@
+Marvel vs. Capcom 2 for PS Vita — Changelog
+
+v1.40
+- Migrated graphics backend to VitaRender.
+- Added built-in VitaRender in-game menu (L + R + SELECT) with Cheats (disabled automatically in online play), Performance HUD, JPG Screenshots, Display Options, and Log Export.
+- Removed SELECT touch-pad toggle in matches so it no longer conflicts with L + R + SELECT.
+- Fixed sprite border wrap lines at 544p and widened full-screen flashes/fades and hyper-combo backgrounds in 16:9 widescreen mode.
+
+v1.30
+- Added Custom button mapping (including Rear Touch Left/Right) and Right Stick shortcuts (Up = Double Punch, Down = Double Kick).
+- Fixed classic controls snapback input (now requires quarter-circle forward + assist, L+R triggers Variable Combination).
+- Fixed Aurora Borealis colors on Stage 7, carnival clown animation, leaderboard background, Shop D-Pad navigation, Training menu sensitivity, Game Over continue prompt, and stray touch glyphs on loading/Secret Factor screens.
+- Added native 544p FBO scaling, true 16:9 widescreen stages, and 4:3 marble borders.

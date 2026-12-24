@@ -10,6 +10,7 @@ No commercial game data is included. You must supply your own copy of each game.
 
 | Cover | Game | Title ID | Version | Folder | Source |
 | :---: | :--- | :---: | :---: | :---: | :---: |
+| <img src="Marvel%20VS%20Capcom%202/icon0.png" width="64" alt="Marvel vs. Capcom 2"> | **Marvel vs. Capcom 2** *(iOS 1.00.00)* | `MVSC00001` | `01.40` | [Open Folder](Marvel%20VS%20Capcom%202/) | [Source Code](https://github.com/vitarender/Marvel-Vs-Capcom-2-PSVita) |
 | <img src="Sonic%20Riders/icon0.png" width="64" alt="Sonic Riders"> | **Sonic Riders** *(PC 2006)* | `SNRD00001` | `01.10` | [Open Folder](Sonic%20Riders/) | [Source Code]() |
 | <img src="The%20Simpsons%20Arcade/icon0.png" width="64" alt="The Simpsons Arcade"> | **The Simpsons Arcade** *(iOS 1.1.43)* | `SMPA00001` | `01.20` | [Open Folder](The%20Simpsons%20Arcade/) | [Source Code](https://github.com/vitarender/The-Simpsons-Arcade-PSVita) |
 
