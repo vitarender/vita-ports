@@ -1,5 +1,8 @@
 Marvel vs. Capcom 2 for PS Vita — Changelog
 
+v1.40 (Hotfix)
+- Updated VitaRender runtime for improved performance and stability.
+
 v1.40
 - Migrated graphics backend to VitaRender.
 - Added built-in VitaRender in-game menu (L + R + SELECT) with Cheats (disabled automatically in online play), Performance HUD, JPG Screenshots, Display Options, and Log Export.

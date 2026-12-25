@@ -1,5 +1,8 @@
 Sonic Riders for PS Vita — Changelog
 
+v1.10 (Hotfix)
+- Updated VitaRender runtime for improved performance and stability.
+
 v1.10
 - Migrated graphics backend from vitaGL to VitaRender.
 - The game runs at native resolution.
