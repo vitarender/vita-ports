@@ -1,0 +1,12 @@
+DJMAX Ray for PS Vita — Changelog
+
+v1.10
+- Migrated graphics backend to VitaRender.
+- Moved audio mixing to Core 3 via VitaRenderMedia for lower latency and steadier frame pacing.
+- Added single-file djmax_data.vlz4 archive support and tools/prepare_data.py, reducing SD card usage by ~89% (~5.4 GB loose files down to ~595 MB) with no on-console unpacking.
+- Improved song loading speed by ~65% through multi-core keysound prefetching.
+- Eliminated gameplay hitches and song-select stuttering.
+- Added built-in VitaRender in-game menu (L + R + SELECT) with Cheats (Music -> Unlock all Hidden Song), Performance HUD, JPG Screenshots, Display Options, and Log Export.
+
+v1.00
+- Initial PS Vita release.
