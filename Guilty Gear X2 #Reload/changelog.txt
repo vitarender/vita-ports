@@ -1,0 +1,5 @@
+Guilty Gear X2 #Reload for PS Vita — Changelog
+
+v1.00
+- Initial PS Vita release powered by VitaRender (SceGxm) and pcrecomp.
+- Locked 60 FPS.
