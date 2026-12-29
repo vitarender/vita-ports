@@ -1,0 +1,6 @@
+Unpacking for PS Vita — Changelog
+
+v1.00
+- Initial PS Vita release built on Radical + dn2cpp AOT with VitaRenderGxmOverlay.
+- Unified ux0:data/unpacking/ folder with LZ4-compressed texture pack (~397 MiB total) and Ogg Vorbis Wwise audio.
+- Full physical controls (Left Stick, D-Pad zoom/menus, L/R room switch, Start pause) plus front touchscreen and native SceImeDialog keyboard for album names.
