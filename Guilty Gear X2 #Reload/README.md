@@ -11,14 +11,14 @@ Unofficial PlayStation Vita port of **Guilty Gear X2 #Reload** (PC), powered by 
 - **Performance:** Locked 60 FPS (hardware-tested on PS Vita FW 3.65)
 - **In-Game Menu:** Press **`L + R + SELECT`** at any time
 
-> No commercial game files, PC executables, or Sony modules (`libshacccg.suprx`) are included. Supply your own PC copy of **Guilty Gear X2 #Reload**.
+> No commercial game files, PC executables, or Sony modules (`libshacccg.suprx`) are included. Supply your own PC copy of **Guilty Gear X2 #Reload** (Steam Build `373753`).
 
 ## Requirements
 
 - PlayStation Vita or PS TV with HENkaku / Ensō (3.60 / 3.65) and **Enable unsafe homebrew** enabled.
 - **`libshacccg.suprx`** in `ur0:data/` (extracted with [ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D) or ShaRKF00D).
 - Extended memory (`ATTRIBUTE2=12`) is built into the VPK (`kubridge` is **not** required).
-- PC copy of **Guilty Gear X2 #Reload** containing `ggx2.exe` (`1,818,624` bytes, SHA-256 `af688cac37b25830b504d866d30fc74ca2038915b25b0cf9ee1431ae2c7a61e5`).
+- PC copy (Steam Build `373753`) of **Guilty Gear X2 #Reload** containing `ggx2.exe` (`1,818,624` bytes, SHA-256 `af688cac37b25830b504d866d30fc74ca2038915b25b0cf9ee1431ae2c7a61e5`).
 
 ## Install & Data Layout
 
