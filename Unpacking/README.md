@@ -10,7 +10,7 @@ Unofficial PlayStation Vita port of **Unpacking** (PC), built on the open-source
 - **Version:** `01.00`
 - **In-Game Menu:** Press **`L + R + SELECT`** at any time
 
-> No commercial game files or Sony modules (`libshacccg.suprx`) are included. Supply your own legally owned PC copy of **Unpacking** (Steam, Unity `2019.4.41f1` Mono build).
+> No commercial game files or Sony modules (`libshacccg.suprx`) are included. Supply your own legally owned PC copy of **Unpacking** (Steam Build `20252641`, Unity `2019.4.41f1` Mono build).
 
 ## Requirements
 
