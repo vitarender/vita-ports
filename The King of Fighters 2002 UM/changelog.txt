@@ -1,0 +1,5 @@
+The King of Fighters 2002 Unlimited Match for PS Vita — Changelog
+
+v1.00
+- Initial PS Vita release powered by VitaRender (SceGxm) and pcrecomp.
+- Locked 60 FPS with native hardware BGRA/XRGB8888/ARGB1555 textures, PlayStation button prompts, LZ4-HC data packing, and built-in cheats/options menu.
