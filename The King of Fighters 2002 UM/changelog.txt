@@ -1,5 +1,15 @@
 The King of Fighters 2002 Unlimited Match for PS Vita — Changelog
 
+v1.10
+- Fixed missing visual effects and animations during DM, SDM, and MAX2 (HSDM) ultimate attacks.
+- Improved input responsiveness for special and ultimate moves (better analog stick diagonals and fewer missed button presses during fights).
+- Fixed texture glitches, black/color blocks, and crashes during long play sessions by greatly reducing fighter sprite VRAM usage and adding automatic memory cleanup.
+- Fixed a crash in the audio mixer and prevented character attack voices from cutting out after extended play.
+- Fixed controls becoming unresponsive after pressing START when PC settings were included in the data pack (no need to repack your data).
+- Improved controller compatibility on PS Vita and PS TV / DualShock 4, keeping the controller locked to Player 1.
+- Fixed Simplified Chinese, Traditional Chinese, and Korean menu text rendering (font cache rebuilds automatically on first launch).
+- Reduced overall RAM usage to leave more free system memory.
+
 v1.00
-- Initial PS Vita release powered by VitaRender (SceGxm) and pcrecomp.
-- Locked 60 FPS with native hardware BGRA/XRGB8888/ARGB1555 textures, PlayStation button prompts, LZ4-HC data packing, and built-in cheats/options menu.
+- Initial PS Vita release powered by VitaRender.
+- Locked 60 FPS, PlayStation button prompts, compressed data pack support, and built-in cheats/options menu.

@@ -27,6 +27,7 @@ VLZ4_RAW_FLAG = 0x80000000
 VLZ4_OUT_NAME = "kof02um_data.vlz4"
 
 SKIP_REL = {
+    "~settings.bin",
     "fonts/button-2x.png",
     "fonts/button-2x.txt",
     "fonts/button-3x.png",
@@ -81,10 +82,12 @@ def collect_data_files(data_src: str):
     for dp, dn, fn in os.walk(data_src):
         rel_dir = os.path.relpath(dp, data_src)
         if rel_dir == ".":
-            dn[:] = sorted(d for d in dn if d.lower() != "movie")
+            dn[:] = sorted(d for d in dn if d.lower() not in ("movie", "~download") and not d.startswith("~"))
         else:
-            dn.sort()
+            dn[:] = sorted(d for d in dn if not d.startswith("~"))
         for name in sorted(fn):
+            if name.startswith("~"):
+                continue
             rel = name if rel_dir == "." else f"{rel_dir}/{name}"
             rel_posix = rel.replace("\\", "/")
             rel_low = rel_posix.lower()
